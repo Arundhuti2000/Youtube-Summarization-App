@@ -1,0 +1,10 @@
+streamlit
+youtube-transcript-api
+yt-dlp
+ffmpeg-python
+llama-cpp-python
+farm-haystack[inference]
+openai-whisper
+torch
+requests
+urllib3
